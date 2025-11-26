@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"App","l":"BinaryFileManager"},{"p":"App","l":"ComputerSystem"},{"p":"App","l":"Copier"},{"p":"App","l":"ElectronicEquipment"},{"p":"App","l":"InventoryManager"},{"p":"App","l":"Main"},{"p":"App","l":"Printer"}];updateSearchResults();
